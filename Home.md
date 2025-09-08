@@ -66,7 +66,68 @@ _* Conclusão: o que foi planejado inicialmente foi totalmente executado, sem qu
 
 ## 🛠️ Análise e Projeto do Software
 
+### Projeto Arquitetural
+_TO DO: COMPLETAR Projeto de Componentes (inserir figuras) - Ler pdf de descrição_
 
+O sistema segue a arquitetura MVC (Model-View-Controller), e está organizada nos seguintes pacotes:
 
+**model →** contém a entidade `Tarefa`, que representa os dados da aplicação.
+
+**repository →** camada de persistência de dados, que utiliza o `TarefaRepository` para realizar operações CRUD no banco H2.
+
+**controller →** expõe os endpoints REST para operações sobre tarefas, controlando o fluxo entre as camadas.
+
+**config →** contém a classe de configuração da aplicação que permite a integração e comunicação com o frontend.
+
+**resources →** armazena o arquivo `application.properties`, que define as configurações do banco de dados H2.
+
+### Projeto de Componentes
+_TO DO: COMPLETAR ITEM Projeto Arquitetural (inserir figuras) - Ler pdf de descrição_
+
+**FRONTEND**
+
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+
+**BACKEND**
+
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
+![JPA](https://img.shields.io/badge/JPA-336791?style=for-the-badge&logo=hibernate&logoColor=white)
+
+**BANCO DE DADOS**
+
+![H2 Database](https://img.shields.io/badge/H2-004d61?style=for-the-badge&logo=h2&logoColor=white)
+
+**OUTRAS FERRAMENTAS UTILIZADAS**
+
+![GIT](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
+
+### Propriedades e princípios de projeto
+
+Coesão: cada classe tem responsabilidade única (ex: TarefaController apenas lida com as requisições).
+
+Baixo acoplamento: controladores chamam repositórios sem dependências desnecessárias.
+
+Validação de dados: uso de @NotBlank no campo descrição.
+
+_### Métricas do código-fonte_
+_Devem ser calculadas as métricas finais de tamanho, coesão, acoplamento e complexidade. O uso de plugins para o cálculo é permitido, desde que seja aqui detalhado._
+_TO DO: fazer esse item todo_
 
 ## 🎯 Conclusão
+
+### Lições Aprendidas
+1. Valor da comunicação clara entre a equipe e da documentação do projeto.
+2. Benefícios da divisão de tarefas e uso de metodologias ágeis.
+3. Experiência em trabalhar com Scrum e na entrega de uma aplicação de forma incremental.
+4. A importância do versionamento com Git e do uso correto de branches.
+
+### Dificuldades Encontradas
+1. Estruturação do projeto: definir classes, métodos e a arquitetura necessária para garantir o funcionamento correto da aplicação.
+2. Gestão de branches e colaboração: dificuldade devido à experiência limitada com Git e GitHub.
+3. Integração backend-frontend: sincronizar a API com o frontend e garantir a comunicação correta entre as camadas.
