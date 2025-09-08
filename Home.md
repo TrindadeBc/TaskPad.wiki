@@ -107,17 +107,20 @@ _TO DO: COMPLETAR ITEM Projeto Arquitetural (inserir figuras) - Ler pdf de descr
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
 
-### Propriedades e princípios de projeto
+### Propriedades e princípios de projeto _(TO DO: melhorar esse item todo)_
 
-Coesão: cada classe tem responsabilidade única (ex: TarefaController apenas lida com as requisições).
+* **Coesão:** cada classe tem responsabilidade única (ex: _TarefaController_ apenas lida com as requisições).
 
-Baixo acoplamento: controladores chamam repositórios sem dependências desnecessárias.
+* **Baixo acoplamento:** controladores chamam repositórios sem dependências desnecessárias.
 
-Validação de dados: uso de @NotBlank no campo descrição.
+* **Validação de dados:** uso de @NotBlank no campo descrição.
+```
+@NotBlank
+private String descricao;
+```
 
-_### Métricas do código-fonte_
+### Métricas do código-fonte _(TO DO: fazer esse item todo)_
 _Devem ser calculadas as métricas finais de tamanho, coesão, acoplamento e complexidade. O uso de plugins para o cálculo é permitido, desde que seja aqui detalhado._
-_TO DO: fazer esse item todo_
 
 ## 🎯 Conclusão
 
