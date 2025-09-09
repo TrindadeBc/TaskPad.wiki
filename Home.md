@@ -51,21 +51,24 @@ O projeto foi desenvolvido de forma colaborativa, com todos os membros participa
 
 _Apresente os números do projeto (descrição quantitativa): total de sprints, data de kick-off, cerimônias, gráficos burndown etc._
 
+Data de Kick-off: 26/07/2025
+
 <img width="1118" height="463" alt="image" src="https://github.com/user-attachments/assets/264e7c5d-f6f6-4ac3-a4dd-f0f588833ca7" />
-_* Total de sprints: 4_
+Total de sprints: 4
 <img width="1491" height="722" alt="image" src="https://github.com/user-attachments/assets/3295c642-8c74-49f0-a0ec-334ea1f836a6" />
-_* Burndown Sprint 1_
+Burndown Sprint 1
 
 <img width="1472" height="668" alt="image" src="https://github.com/user-attachments/assets/0b1897d6-8cc1-4802-a4e7-51ca255a428f" />
-_* Burndown Sprint 2_
+Burndown Sprint 2
 
 <img width="1479" height="674" alt="image" src="https://github.com/user-attachments/assets/3736fea9-2b61-4e66-a97f-5ea428adbaee" />
-_* Burndown Sprint 3_
+Burndown Sprint 3
 
 <img width="1493" height="675" alt="image" src="https://github.com/user-attachments/assets/c893e96c-2715-4561-86a7-9630f489b0bf" />
-_* Burndown Sprint 4_
+Burndown Sprint 4
 
-_* Data de Kick-off: 26/07/2025_
+<img width="1485" height="769" alt="image" src="https://github.com/user-attachments/assets/3c4db876-53a2-4b00-99a2-3c8ed45cd8f3" />
+Nosso diagrama de fluxo cumlativo demostra como as tarefas foram efetuadas de forma mais gradual nas ultimas sprints
 
 _* Cerimônias (Scrum adaptado): planning, reuniões de acompanhamento, review e retrospectiva ao final de cada sprint._
 
