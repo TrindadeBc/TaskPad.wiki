@@ -51,8 +51,8 @@ O projeto foi desenvolvido de forma colaborativa, com todos os membros participa
 
 _Apresente os números do projeto (descrição quantitativa): total de sprints, data de kick-off, cerimônias, gráficos burndown etc._
 
-_* Total de sprints: 4_
 <img width="1118" height="463" alt="image" src="https://github.com/user-attachments/assets/264e7c5d-f6f6-4ac3-a4dd-f0f588833ca7" />
+_* Total de sprints: 4_
 
 _* Data de Kick-off: 26/07/2025_
 
