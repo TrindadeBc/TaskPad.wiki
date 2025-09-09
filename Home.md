@@ -37,7 +37,7 @@ O grupo adotou o **Scrum** adaptado ao ambiente acadêmico, estruturando o desen
 
 
 ### Integrantes e Papéis
-[Bernardo](https://github.com/TrindadeBc)
+[Bernardo Trindade](https://github.com/TrindadeBc)
 
 [Danilo Eduardo](https://github.com/DaniloPlissken)
 
@@ -53,6 +53,17 @@ _Apresente os números do projeto (descrição quantitativa): total de sprints, 
 
 <img width="1118" height="463" alt="image" src="https://github.com/user-attachments/assets/264e7c5d-f6f6-4ac3-a4dd-f0f588833ca7" />
 _* Total de sprints: 4_
+<img width="1491" height="722" alt="image" src="https://github.com/user-attachments/assets/3295c642-8c74-49f0-a0ec-334ea1f836a6" />
+_* Burndown Sprint 1_
+
+<img width="1472" height="668" alt="image" src="https://github.com/user-attachments/assets/0b1897d6-8cc1-4802-a4e7-51ca255a428f" />
+_* Burndown Sprint 2_
+
+<img width="1479" height="674" alt="image" src="https://github.com/user-attachments/assets/3736fea9-2b61-4e66-a97f-5ea428adbaee" />
+_* Burndown Sprint 3_
+
+<img width="1493" height="675" alt="image" src="https://github.com/user-attachments/assets/c893e96c-2715-4561-86a7-9630f489b0bf" />
+_* Burndown Sprint 4_
 
 _* Data de Kick-off: 26/07/2025_
 
