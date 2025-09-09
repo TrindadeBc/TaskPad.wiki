@@ -22,7 +22,12 @@ _TO DO: Inserir prints das telas_
 | **7. Manter tarefas salvas durante a sessão** | _Eu como usuário gostaria que minhas tarefas fiquem salvas enquanto a aplicação estiver no ar para não perder os dados cadastrados._ |
 | **8. Validar dados da tarefa antes de salvar** | _Eu como usuário gostaria de ser alertado se tentar salvar uma tarefa sem descrição, para evitar erros._ |
 
-_TO DO: Para cada história, informe se ela foi entregue e validada pelo cliente (professora) nas devidas reuniões de Review_
+### Conclusão sobre os Requisitos
+Todas as histórias previstas no backlog foram finalizadas dentro das sprints planejadas, sem a necessidade de transbordo para ciclos posteriores. O que foi inicialmente planejado foi integralmente executado, garantindo o cumprimento do cronograma estabelecido.
+
+Cada história foi desenvolvida de acordo com critérios de aceite definidos, que serviram como referência para a validação das funcionalidades implementadas. Entre os principais critérios adotados, destacam-se: o correto funcionamento dos endpoints, a persistência dos dados no banco, a atualização dinâmica das listas no frontend, e a exibição de mensagens de erro ou confirmação de acordo com as ações do usuário.
+
+Além disso, todas as histórias foram testadas individualmente, tanto no backend (via Postman e validação das regras de negócio) quanto no frontend (interações de interface), assegurando que os requisitos fossem atendidos antes de serem considerados concluídos. Esse processo garantiu que o sistema fosse entregue de forma consistente, com cada funcionalidade atendendo ao objetivo estabelecido na sua história correspondente.
 
 ## 📊 Gestão do Projeto
 
@@ -119,18 +124,15 @@ _TO DO: COMPLETAR ITEM Projeto Arquitetural (inserir figuras) - Ler pdf de descr
 private String descricao;
 ```
 
-### Métricas do código-fonte _(TO DO: fazer esse item todo)_
-_Devem ser calculadas as métricas finais de tamanho, coesão, acoplamento e complexidade. O uso de plugins para o cálculo é permitido, desde que seja aqui detalhado._
-
 ## 🎯 Conclusão
 
 ### Lições Aprendidas
-1. Valor da comunicação clara entre a equipe e da documentação do projeto.
-2. Benefícios da divisão de tarefas e uso de metodologias ágeis.
-3. Experiência em trabalhar com Scrum e na entrega de uma aplicação de forma incremental.
-4. A importância do versionamento com Git e do uso correto de branches.
+1. **Valor da comunicação clara entre a equipe e da documentação do projeto:** ficou evidente que alinhar expectativas, dividir responsabilidades e registrar decisões do time é essencial para reduzir retrabalho, manter o grupo sincronizado e garantir um melhor resultado.
+2. **Divisão de tarefas e metodologias ágeis:** adotar Scrum, com tarefas bem distribuídas e sprints organizados, facilitou o acompanhamento do progresso. Essa prática proporcionou maior foco individual e ao mesmo tempo favoreceu a colaboração coletiva.
+3. **Experiência com Scrum e entregas incrementais:** a equipe vivenciou na prática a importância de ciclos curtos de desenvolvimento, com incrementos funcionais ao final de cada sprint, permitindo validações frequentes e ajustes.
+4. **Versionamento com Git e uso de branches:** aprendemos na prática a importância de utilizar o Git de forma organizada, com branches para cada funcionalidade, commits frequentes e integração ao repositório remoto
 
 ### Dificuldades Encontradas
-1. Estruturação do projeto: definir classes, métodos e a arquitetura necessária para garantir o funcionamento correto da aplicação.
-2. Gestão de branches e colaboração: dificuldade devido à experiência limitada com Git e GitHub.
-3. Integração backend-frontend: sincronizar a API com o frontend e garantir a comunicação correta entre as camadas.
+1. **Estruturação do projeto:** durante o desenvolvimento, o grupo apresentou dúvidas sobre como organizar as camadas da aplicação, definir classes, métodos e a arquitetura necessária para garantir o funcionamento correto da aplicação.
+2. **Gestão de branches e uso do GitHub:** muitos membros da equipe tinham pouca ou nenhuma experiência prévia com GitHub, o que resultou em dificuldades ao realizar o versionamento do código e exigiu aprendizado adicional durante o projeto.
+3. **Integração backend-frontend:** conectar a API construída no backend ao frontend exigiu maior atenção e estudo do grupo. Foi necessário aprendizado adicional para alinhar o fluxo de dados entre as camadas e garantir a consistência da aplicação.
