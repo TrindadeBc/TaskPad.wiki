@@ -1,5 +1,9 @@
 # Welcome to the TaskPad Wiki! 
 
+<p align="center">
+  <img width="220" height="255" alt="taskpad" src="https://github.com/user-attachments/assets/ced44f9d-5256-4cf4-b362-18d4cf5941d5" />
+</p>
+
 ## 🏠 Introdução (Home)
 
 O **TaskPad** é um sistema de gerenciamento de tarefas desenvolvido para facilitar a organização e o acompanhamento de atividades do dia a dia. A aplicação permite ao usuário cadastrar, listar, editar, excluir e concluir tarefas, oferecendo uma forma prática de manter controle sobre compromissos pendentes e já finalizados. O principal objetivo é auxiliar na organização pessoal e na produtividade, transformando a gestão de tarefas em uma experiência mais leve, intuitiva e eficiente.
@@ -47,63 +51,68 @@ O grupo adotou o **Scrum** adaptado ao ambiente acadêmico, estruturando o desen
 
 O projeto foi desenvolvido de forma colaborativa, com todos os membros participando ativamente de cada fase do trabalho. Cada integrante contribuiu no estudo e entendimento dos requisitos e da arquitetura, na implementação gradual do backend e frontend, na realização de testes e na elaboração e revisão coletiva da documentação e relatório final. Dessa forma, foi possível que todos os membros experienciassem os múltiplos papéis, como Product Owner, Scrum Master e Desenvolvedor, existentes dentro de um mesmo time, garantindo que cada um tivesse domínio do sistema e contribuísse de forma equitativa para o sucesso do projeto.
 
-### Números do Projeto (TO DO: melhorar esse item)
+### Números do Projeto
 
-_Apresente os números do projeto (descrição quantitativa): total de sprints, data de kick-off, cerimônias, gráficos burndown etc._
+* **Data de Kick-off:** 26/07/2025
+* **Cerimônias (Scrum adaptado)**: planning, reuniões de acompanhamento, review e retrospectiva ao final de cada sprint.
+* **Transbordos:** não houve transbordo de histórias durante o desenvolvimento.
+* **Backlog**:
+  * **Backlog inicial:** 8 histórias planejadas.
+  * **Backlog final:** 8 histórias concluídas.
 
-Data de Kick-off: 26/07/2025
+* **Conclusão:** o que foi planejado inicialmente foi totalmente executado, sem que houvesse transbordo de histórias durante o desenvolvimento. Todas as tarefas previstas no backlog foram concluídas dentro das sprints planejadas, garantindo que o projeto seguisse conforme o cronograma estabelecido.
 
-<img width="1118" height="463" alt="image" src="https://github.com/user-attachments/assets/264e7c5d-f6f6-4ac3-a4dd-f0f588833ca7" />
-Total de sprints: 4
-<img width="1491" height="722" alt="image" src="https://github.com/user-attachments/assets/3295c642-8c74-49f0-a0ec-334ea1f836a6" />
-Burndown Sprint 1
+### Métricas no Jira
+<p align="center">
+  <img width="900" alt="image" src="https://github.com/user-attachments/assets/264e7c5d-f6f6-4ac3-a4dd-f0f588833ca7" />
+  <br>Total de sprints: 4
+</p>
+<p align="center">
+  <img width="900" alt="Burndown Sprint 1" src="https://github.com/user-attachments/assets/3295c642-8c74-49f0-a0ec-334ea1f836a6" />
+  <br>Burndown Sprint 1
+</p>
+<p align="center">
+  <img width="900" alt="Burndown Sprint 2" src="https://github.com/user-attachments/assets/0b1897d6-8cc1-4802-a4e7-51ca255a428f" />
+  <br>Burndown Sprint 2
+</p>
+<p align="center">
+  <img width="900" alt="Burndown Sprint 3" src="https://github.com/user-attachments/assets/3736fea9-2b61-4e66-a97f-5ea428adbaee" />
+  <br>Burndown Sprint 3
+</p>
+<p align="center">
+  <img width="900" alt="Burndown Sprint 4" src="https://github.com/user-attachments/assets/c893e96c-2715-4561-86a7-9630f489b0bf" />
+  <br>Burndown Sprint 4
+</p>
+<p align="center">
+  <img width="900" alt="image" src="https://github.com/user-attachments/assets/3c4db876-53a2-4b00-99a2-3c8ed45cd8f3" />
+</p>
 
-<img width="1472" height="668" alt="image" src="https://github.com/user-attachments/assets/0b1897d6-8cc1-4802-a4e7-51ca255a428f" />
-Burndown Sprint 2
+O diagrama de fluxo cumulativo evidencia que a realização das tarefas ocorreu de maneira mais gradual nas sprints finais.
 
-<img width="1479" height="674" alt="image" src="https://github.com/user-attachments/assets/3736fea9-2b61-4e66-a97f-5ea428adbaee" />
-Burndown Sprint 3
-
-<img width="1493" height="675" alt="image" src="https://github.com/user-attachments/assets/c893e96c-2715-4561-86a7-9630f489b0bf" />
-Burndown Sprint 4
-
-<img width="1485" height="769" alt="image" src="https://github.com/user-attachments/assets/3c4db876-53a2-4b00-99a2-3c8ed45cd8f3" />
-Nosso diagrama de fluxo cumlativo demostra como as tarefas foram efetuadas de forma mais gradual nas ultimas sprints
-
-_* Cerimônias (Scrum adaptado): planning, reuniões de acompanhamento, review e retrospectiva ao final de cada sprint._
-
-_* Burndown: inserir gráfico e procurar outras métricas no Jira_
-
-_* Transbordos: não houve transbordo de histórias durante o desenvolvimento._
-
-_### Backlog_
-
-_* Backlog inicial: 8 histórias planejadas._
-
-_* Backlog final: 8 histórias concluídas._
-
-_* Conclusão: o que foi planejado inicialmente foi totalmente executado, sem que houvesse transbordo de histórias durante o desenvolvimento. Todas as tarefas previstas no backlog foram concluídas dentro das sprints planejadas, garantindo que o projeto seguisse conforme o cronograma estabelecido._
 
 ## 🛠️ Análise e Projeto do Software
 
 ### Projeto Arquitetural
-_TO DO: COMPLETAR Projeto de Componentes (inserir figuras) - Ler pdf de descrição_
+O sistema foi desenvolvido seguindo a arquitetura MVC (Model–View–Controller), que promove a separação de responsabilidades entre as camadas da aplicação.
 
-O sistema segue a arquitetura MVC (Model-View-Controller), e está organizada nos seguintes pacotes:
+* **View (Frontend):** responsável pela interface com o usuário, construída com HTML, CSS, JavaScript e Angular. É a camada que apresenta as informações de forma clara e interativa, permitindo a execução de ações como cadastrar, editar, concluir e excluir tarefas.
 
-**model →** contém a entidade `Tarefa`, que representa os dados da aplicação.
+* **Controller e Model (Backend):** implementado em Java com Spring Boot, fornece a lógica de negócio e expõe endpoints REST que recebem as requisições do frontend. O Controller atua como intermediário entre a interface e os dados, enquanto o Model representa as entidades principais do sistema.
 
-**repository →** camada de persistência de dados, que utiliza o `TarefaRepository` para realizar operações CRUD no banco H2.
+* **Persistência de Dados - Repository (Backend):** utiliza JPA com banco de dados H2 para armazenar as informações de forma estruturada, garantindo que as tarefas sejam registradas, consultadas e manipuladas conforme solicitado pelo usuário.
 
-**controller →** expõe os endpoints REST para operações sobre tarefas, controlando o fluxo entre as camadas.
+* **Configuração:** engloba as definições de infraestrutura necessárias para o funcionamento do sistema, como conexão ao banco e configuração para integração e comunicação entre frontend e backend.
 
-**config →** contém a classe de configuração da aplicação que permite a integração e comunicação com o frontend.
-
-**resources →** armazena o arquivo `application.properties`, que define as configurações do banco de dados H2.
 
 ### Projeto de Componentes
-_TO DO: COMPLETAR ITEM Projeto Arquitetural (inserir figuras) - Ler pdf de descrição_
 
+#### Diagrama de Classes UML (backend)
+
+<div align="center">
+  <img width="700" height="809" alt="diagrama" src="https://github.com/user-attachments/assets/89fb3fa3-c2ee-4216-9a54-b76c7032f54c" />
+</div>
+
+#### Tecnologias e Ferramentas Utilizadas
 **FRONTEND**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
@@ -126,6 +135,7 @@ _TO DO: COMPLETAR ITEM Projeto Arquitetural (inserir figuras) - Ler pdf de descr
 ![GIT](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
+
 
 ### Propriedades e princípios de projeto _(TO DO: melhorar esse item todo)_
 
