@@ -10,7 +10,7 @@ O **TaskPad** é um sistema de gerenciamento de tarefas desenvolvido para facili
 
 A **motivação** para o desenvolvimento do TaskPad surgiu da necessidade de dispor de uma ferramenta simples e acessível para otimizar a gestão de tarefas em contextos acadêmicos e profissionais. Durante o processo de desenvolvimento, foi possível aplicar de forma prática os conceitos de Processo de Desenvolvimento de Software estudados na disciplina, consolidando o aprendizado por meio da criação de um sistema funcional.
 
-_TO DO: Inserir prints das telas_
+
 
 ## 📋 Requisitos
 
