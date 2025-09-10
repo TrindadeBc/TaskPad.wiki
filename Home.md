@@ -37,7 +37,7 @@ Além disso, todas as histórias foram testadas individualmente, tanto no backen
 
 ### Metodologia
 
-O grupo adotou o **Scrum** adaptado ao ambiente acadêmico, estruturando o desenvolvimento em sprints quinzenais. Durante cada sprint, foram realizadas reuniões de acompanhamento e discussão, permitindo monitorar o progresso das tarefas e ajustar prioridades quando necessário. Ao final de cada ciclo, foram conduzidos reviews, nos quais os resultados das histórias implementadas eram apresentados e validados. Para gerenciar o backlog e organizar as tarefas de cada sprint, o grupo utilizou a ferramenta **Jira**, garantindo maior controle e organização do progresso do projeto.
+O grupo adotou o **Scrum** adaptado ao ambiente acadêmico, estruturando o desenvolvimento em sprints variaveis. Durante cada sprint, foram realizadas reuniões de acompanhamento e discussão, permitindo monitorar o progresso das tarefas e ajustar prioridades quando necessário. Ao final de cada ciclo, foram conduzidos reviews, nos quais os resultados das histórias implementadas eram apresentados e validados. Para gerenciar o backlog e organizar as tarefas de cada sprint, o grupo utilizou a ferramenta **Jira**, garantindo maior controle e organização do progresso do projeto.
 
 
 ### Integrantes e Papéis
