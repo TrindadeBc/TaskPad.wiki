@@ -1,7 +1,8 @@
 # Welcome to the TaskPad Wiki! 
 
 <p align="center">
-<img width="544" height="480" alt="logo_taskpad_black2" src="https://github.com/user-attachments/assets/6c379642-98cf-4d65-a3d2-cef8b0d08545" />
+
+<img width="495" height="403" alt="Captura de tela 2025-09-10 015755" src="https://github.com/user-attachments/assets/5bfe0d8f-3ccc-4d4b-9d26-c796b01fb34d" />
 
 </p>
 
