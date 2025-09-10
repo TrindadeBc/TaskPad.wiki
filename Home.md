@@ -108,7 +108,7 @@ O sistema foi desenvolvido seguindo a arquitetura MVC (Model–View–Controller
 #### Diagrama de Classes UML (backend)
 
 <div align="center">
-  <img width="700" height="809" alt="diagrama" src="https://github.com/user-attachments/assets/89fb3fa3-c2ee-4216-9a54-b76c7032f54c" />
+  <img width="700" height="850" alt="diagrama" src="https://github.com/user-attachments/assets/89fb3fa3-c2ee-4216-9a54-b76c7032f54c" />
 </div>
 
 #### Tecnologias e Ferramentas Utilizadas
