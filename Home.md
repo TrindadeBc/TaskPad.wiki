@@ -2,7 +2,8 @@
 
 <p align="center">
  
-<img width="601" height="677" alt="logo_taskpad_black" src="https://github.com/user-attachments/assets/c9668230-6961-45b1-9c00-f25169260f05" />
+<img width="621" height="712" alt="logo_taskpad_black" src="https://github.com/user-attachments/assets/ed4f5bf1-ae3c-4935-ace6-723c64b029e3" />
+
 
 </p>
 
