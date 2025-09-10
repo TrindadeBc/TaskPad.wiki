@@ -62,7 +62,7 @@ O projeto foi desenvolvido de forma colaborativa, com todos os membros participa
 
 * **Conclusão:** o que foi planejado inicialmente foi totalmente executado, sem que houvesse transbordo de histórias durante o desenvolvimento. Todas as tarefas previstas no backlog foram concluídas dentro das sprints planejadas, garantindo que o projeto seguisse conforme o cronograma estabelecido.
 
-### Métricas no Jira
+### Métricas Jira
 <p align="center">
   <img width="900" alt="image" src="https://github.com/user-attachments/assets/264e7c5d-f6f6-4ac3-a4dd-f0f588833ca7" />
   <br>Total de sprints: 4
@@ -86,7 +86,6 @@ O projeto foi desenvolvido de forma colaborativa, com todos os membros participa
 <p align="center">
   <img width="900" alt="image" src="https://github.com/user-attachments/assets/3c4db876-53a2-4b00-99a2-3c8ed45cd8f3" />
 </p>
-
 O diagrama de fluxo cumulativo evidencia que a realização das tarefas ocorreu de maneira mais gradual nas sprints finais.
 
 
@@ -113,41 +112,76 @@ O sistema foi desenvolvido seguindo a arquitetura MVC (Model–View–Controller
 </div>
 
 #### Tecnologias e Ferramentas Utilizadas
-**FRONTEND**
+> **FRONTEND**
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 
-**BACKEND**
+> **BACKEND**
 
 ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring-boot&logoColor=white)
 ![JPA](https://img.shields.io/badge/JPA-336791?style=for-the-badge&logo=hibernate&logoColor=white)
 
-**BANCO DE DADOS**
+> **BANCO DE DADOS**
 
 ![H2 Database](https://img.shields.io/badge/H2-004d61?style=for-the-badge&logo=h2&logoColor=white)
 
-**OUTRAS FERRAMENTAS UTILIZADAS**
+> **OUTRAS FERRAMENTAS UTILIZADAS**
 
 ![GIT](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white)
 
 
-### Propriedades e princípios de projeto _(TO DO: melhorar esse item todo)_
+### Propriedades e princípios de projeto
 
-* **Coesão:** cada classe tem responsabilidade única (ex: _TarefaController_ apenas lida com as requisições).
+O desenvolvimento do sistema seguiu boas práticas de engenharia de software, com foco em legibilidade, organização e manutenibilidade:
 
-* **Baixo acoplamento:** controladores chamam repositórios sem dependências desnecessárias.
+**1. Coesão:** cada classe foi projetada para ter uma única responsabilidade, garantindo maior clareza e simplicidade.
 
-* **Validação de dados:** uso de @NotBlank no campo descrição.
+_Exemplo:_ a classe TarefaController é responsável apenas por lidar com as requisições HTTP relacionadas às tarefas.
+
 ```
-@NotBlank
-private String descricao;
+@RestController
+@RequestMapping("/tarefas")
+public class TarefaController {
+    private final TarefaRepository tarefaRepository;
+
+    public TarefaController(TarefaRepository tarefaRepository) {
+        this.tarefaRepository = tarefaRepository;
+    }
+    // apenas lida com as requisições
+}
 ```
+**2. Baixo Acoplamento:** as camadas do sistema foram organizadas de modo que suas dependências sejam mínimas e bem definidas. Os controladores acessam os repositórios por injeção de dependência do Spring, sem instanciar objetos manualmente. Isso garante que o `Controller` dependa apenas da abstração do repositório, não da sua implementação concreta.
+```
+@Autowired
+private TarefaRepository tarefaRepository;
+```
+
+**3. Validação de Dados:** foram aplicadas anotações de validação para assegurar a consistência das informações antes de persistir no banco.
+
+_Exemplo:_ o campo `descricao` da entidade `Tarefa` utiliza `@NotBlank`, garantindo que uma tarefa não seja criada sem descrição.
+```
+@Entity
+public class Tarefa {
+    @NotBlank
+    private String descricao;
+}
+```
+
+**4. Separação de responsabilidades:** a arquitetura em camadas (View, Controller, Model, Repository) divide o sistema em blocos independentes, cada um cuidando de uma parte específica:
+
+View → interface interativa com o usuário.
+
+Controller → recebe e responde às requisições HTTP.
+
+Repository → manipula os dados no banco.
+
+Model → representa as entidades de domínio.
 
 ## 🎯 Conclusão
 
