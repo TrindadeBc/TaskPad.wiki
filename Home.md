@@ -1,7 +1,7 @@
 # Welcome to the TaskPad Wiki! 
 
 <p align="center">
- <img width="832" height="1248" alt="logo_taskpad_black" src="https://github.com/user-attachments/assets/cc42c741-a2b1-4503-a659-ad5b690dcdf1" />
+ <img width="416" height="624" alt="logo_taskpad_black" src="https://github.com/user-attachments/assets/cc42c741-a2b1-4503-a659-ad5b690dcdf1" />
 </p>
 
 ## 🏠 Introdução (Home)
