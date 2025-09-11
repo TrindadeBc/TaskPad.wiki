@@ -1,7 +1,7 @@
 # Welcome to the TaskPad Wiki! 
 
 <p align="center">
-<img width="877" height="779" alt="logo_taskpad_black" src="https://github.com/user-attachments/assets/92db8382-459f-41fc-a393-c3f07ed0fbf8" />
+  <img width="400" height="465" alt="taskpad" src="https://github.com/user-attachments/assets/ced44f9d-5256-4cf4-b362-18d4cf5941d5" />
 </p>
 
 ## 🏠 Introdução (Home)
@@ -15,16 +15,16 @@ A **motivação** para o desenvolvimento do TaskPad surgiu da necessidade de dis
 ## 📋 Requisitos
 
 ### Histórias do Projeto
-| HISTÓRIA | DESCRIÇÃO |
-| --------------- | ------------- |
-| **1. Cadastrar nova tarefa** | _Eu como usuário gostaria de adicionar uma nova tarefa com descrição e data, para que eu possa me organizar melhor._ |
-| **2. Listar todas as tarefas** | _Eu como usuário gostaria de ver todas as minhas tarefas cadastradas, para acompanhar o que preciso fazer._ |
-| **3. Editar tarefa existente** | _Eu como usuário gostaria de editar a descrição e/ou data de uma tarefa, para poder corrigir ou atualizar informações._ |
-| **4. Excluir tarefa** | _Eu como usuário gostaria de poder excluir uma tarefa, para remover o que não for mais necessário._ |
-| **5. Marcar tarefa como concluída** | _Eu como usuário gostaria de marcar uma tarefa como concluída, para acompanhar o que já foi feito._ |
-| **6. Listar tarefas por status** | _Eu como usuário gostaria de filtrar tarefas por status (pendente/concluída)._ |
-| **7. Manter tarefas salvas durante a sessão** | _Eu como usuário gostaria que minhas tarefas fiquem salvas enquanto a aplicação estiver no ar para não perder os dados cadastrados._ |
-| **8. Validar dados da tarefa antes de salvar** | _Eu como usuário gostaria de ser alertado se tentar salvar uma tarefa sem descrição, para evitar erros._ |
+| HISTÓRIA | DESCRIÇÃO | ENTREGUE |
+| --- | --- | --- |
+| **1. Cadastrar nova tarefa** | _Eu como usuário gostaria de adicionar uma nova tarefa com descrição e data, para que eu possa me organizar melhor._ | ✅ |
+| **2. Listar todas as tarefas** | _Eu como usuário gostaria de ver todas as minhas tarefas cadastradas, para acompanhar o que preciso fazer._ | ✅ |
+| **3. Editar tarefa existente** | _Eu como usuário gostaria de editar a descrição e/ou data de uma tarefa, para poder corrigir ou atualizar informações._ | ✅ |
+| **4. Excluir tarefa** | _Eu como usuário gostaria de poder excluir uma tarefa, para remover o que não for mais necessário._ | ✅ |
+| **5. Marcar tarefa como concluída** | _Eu como usuário gostaria de marcar uma tarefa como concluída, para acompanhar o que já foi feito._ | ✅ |
+| **6. Listar tarefas por status** | _Eu como usuário gostaria de filtrar tarefas por status (pendente/concluída)._ | ✅ |
+| **7. Manter tarefas salvas durante a sessão** | _Eu como usuário gostaria que minhas tarefas fiquem salvas enquanto a aplicação estiver no ar para não perder os dados cadastrados._ | ✅ |
+| **8. Validar dados da tarefa antes de salvar** | _Eu como usuário gostaria de ser alertado se tentar salvar uma tarefa sem descrição, para evitar erros._ | ✅ |
 
 ### Conclusão sobre os Requisitos
 Todas as histórias previstas no backlog foram finalizadas dentro das sprints planejadas, sem a necessidade de transbordo para ciclos posteriores. O que foi inicialmente planejado foi integralmente executado, garantindo o cumprimento do cronograma estabelecido.
@@ -37,7 +37,7 @@ Além disso, todas as histórias foram testadas individualmente, tanto no backen
 
 ### Metodologia
 
-O grupo adotou o **Scrum** adaptado ao ambiente acadêmico, estruturando o desenvolvimento em sprints variaveis. Durante cada sprint, foram realizadas reuniões de acompanhamento e discussão, permitindo monitorar o progresso das tarefas e ajustar prioridades quando necessário. Ao final de cada ciclo, foram conduzidos reviews, nos quais os resultados das histórias implementadas eram apresentados e validados. Para gerenciar o backlog e organizar as tarefas de cada sprint, o grupo utilizou a ferramenta **Jira**, garantindo maior controle e organização do progresso do projeto.
+O grupo adotou o **Scrum** adaptado ao ambiente acadêmico, estruturando o desenvolvimento em sprints de acordo com o calendário proposto em aula. Durante cada sprint, foram realizadas reuniões de acompanhamento e discussão, permitindo monitorar o progresso das tarefas e ajustar prioridades quando necessário. Ao final de cada ciclo, foram conduzidos reviews, nos quais os resultados das histórias implementadas eram apresentados e validados. Para gerenciar o backlog e organizar as tarefas de cada sprint, o grupo utilizou a ferramenta **Jira**, garantindo maior controle e organização do progresso do projeto.
 
 
 ### Integrantes e Papéis
@@ -60,7 +60,7 @@ O projeto foi desenvolvido de forma colaborativa, com todos os membros participa
   * **Backlog inicial:** 8 histórias planejadas.
   * **Backlog final:** 8 histórias concluídas.
 
-* **Conclusão:** o que foi planejado inicialmente foi totalmente executado, sem que houvesse transbordo de histórias durante o desenvolvimento. Todas as tarefas previstas no backlog foram concluídas dentro das sprints planejadas, garantindo que o projeto seguisse conforme o cronograma estabelecido.
+* **Conclusão:** o que foi planejado inicialmente foi totalmente executado, **sem que houvesse transbordo de histórias durante o desenvolvimento**. Todas as tarefas previstas no backlog foram concluídas dentro das sprints planejadas, garantindo que o projeto seguisse conforme o cronograma estabelecido.
 
 ### Métricas Jira
 <p align="center">
